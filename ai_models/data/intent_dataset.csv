@@ -1,0 +1,489 @@
+text,intent
+Book a appointment tomorrow at 9am,book
+Book a appointment Wednesday at 11am,book
+Book a checkup next Monday at 9:30 am,book
+I want to book a appointment on 2026-12-24 at 9:30 am,book
+I want to book a followup on next Friday at 9am,book
+I want to book a consultation on tomorrow at 11am,book
+Schedule a checkup for 2026-12-24 around 16:00,book
+Schedule a consultation for 2026-12-24 around 11am,book
+Schedule a appointment for 2026-12-24 around 3pm,book
+Can I reserve a checkup 2026-12-21 at 16:00?,book
+Can I reserve a check-up today at 10:00?,book
+Can I reserve a appointment next Friday at 2pm?,book
+Please book me a check-up next Monday 11am,book
+Please book me a check-up tomorrow 9:30 am,book
+Please book me a follow-up tomorrow 2pm,book
+Set up a check-up on 2026-12-28 at 1:30 pm,book
+Set up a consultation on 2026-12-21 at 15:00,book
+Set up a consultation on next Friday at 9:30 am,book
+I need to make an appointment for a followup Wednesday,book
+I need to make an appointment for a check-up 2026-12-28,book
+I need to make an appointment for a appointment tomorrow,book
+Book appointment next Tuesday at 1:30 pm,book
+Book consultation next Tuesday at 9:30 am,book
+Book follow-up Wednesday at 3:30 pm,book
+Reserve a slot for a appointment Thursday,book
+Reserve a slot for a check-up Thursday,book
+Reserve a slot for a appointment Wednesday,book
+I'd like to schedule a followup at 15:00,book
+I'd like to schedule a appointment at 10:00,book
+I'd like to schedule a follow-up at 1:30 pm,book
+Help me book a appointment 2026-12-24,book
+Help me book a appointment Thursday,book
+Help me book a checkup today,book
+Can we arrange a follow-up for Wednesday at 9:30 am?,book
+Can we arrange a checkup for 2026-12-28 at 2pm?,book
+Can we arrange a checkup for 2026-12-21 at 3pm?,book
+Put me down for a appointment 2026-12-21 at 10:00,book
+Put me down for a check-up next Monday at 11am,book
+Put me down for a appointment 2026-12-24 at 15:00,book
+Lock in a check-up slot at 3pm 2026-12-28,book
+Lock in a followup slot at 2pm next Friday,book
+Lock in a checkup slot at 15:00 next Monday,book
+Book me in for tomorrow at 9am,book
+Book me in for next Monday at 10:00,book
+Book me in for next Friday at 16:00,book
+I would like an appointment next Friday at 3pm,book
+I would like an appointment 2026-12-21 at 15:00,book
+I would like an appointment 2026-12-24 at 9am,book
+Sign me up for a appointment on tomorrow,book
+Sign me up for a check-up on Thursday,book
+Sign me up for a check-up on next Friday,book
+Create a booking for follow-up at 1:30 pm,book
+Create a booking for followup at 15:00,book
+Create a booking for consultation at 15:00,book
+Arrange a followup next Tuesday morning,book
+Arrange a check-up next Monday morning,book
+Arrange a followup today morning,book
+Need a check-up booked for 2026-12-21,book
+Need a consultation booked for Thursday,book
+Need a checkup booked for today,book
+Can I get a followup on tomorrow at 9:30 am?,book
+Can I get a appointment on 2026-12-21 at 9:30 am?,book
+Can I get a followup on next Monday at 10:00?,book
+Schedule me for 15:00 2026-12-21,book
+Schedule me for 15:00 Wednesday,book
+Schedule me for 11am next Friday,book
+Please reserve 1:30 pm on next Tuesday for a followup,book
+Please reserve 3:30 pm on Thursday for a follow-up,book
+Please reserve 9:30 am on 2026-12-21 for a followup,book
+I want an appointment for a checkup,book
+I want an appointment for a check-up,book
+I want an appointment for a followup,book
+Book an appointment today,book
+Confirm a consultation slot for 2026-12-24 at 11am,book
+Confirm a check-up slot for 2026-12-21 at 11am,book
+Confirm a followup slot for next Monday at 16:00,book
+Hold a followup slot 2026-12-21 at 11am,book
+Hold a follow-up slot next Friday at 11am,book
+Hold a consultation slot tomorrow at 3pm,book
+Take a booking for check-up on next Friday,book
+Take a booking for follow-up on today,book
+Take a booking for consultation on next Friday,book
+Make a consultation reservation at 11am,book
+Make a checkup reservation at 3:30 pm,book
+Make a checkup reservation at 10:00,book
+Want to schedule a visit 2026-12-21 at 11am,book
+Want to schedule a visit 2026-12-21 at 15:00,book
+Want to schedule a visit today at 15:00,book
+New consultation booking for tomorrow at 11am,book
+New checkup booking for next Friday at 3:30 pm,book
+New follow-up booking for next Tuesday at 3pm,book
+Requesting a consultation on next Monday at 3pm,book
+Requesting a consultation on next Friday at 1:30 pm,book
+Requesting a follow-up on Wednesday at 3pm,book
+Fix a appointment for me 2026-12-24 at 3:30 pm,book
+Fix a checkup for me next Tuesday at 1:30 pm,book
+Fix a checkup for me today at 16:00,book
+Add a appointment booking 2026-12-24,book
+Add a appointment booking Thursday,book
+Add a consultation booking 2026-12-28,book
+Let me book a followup at 10:00,book
+Let me book a consultation at 9:30 am,book
+Let me book a checkup at 16:00,book
+Pick 3pm on next Tuesday for my consultation,book
+Pick 11am on 2026-12-28 for my consultation,book
+Pick 9am on 2026-12-28 for my followup,book
+Book my next followup for tomorrow,book
+Book my next appointment for 2026-12-28,book
+Book my next followup for Thursday,book
+I'd love to book a checkup Thursday at 11am,book
+I'd love to book a check-up next Friday at 10:00,book
+I'd love to book a appointment Wednesday at 3:30 pm,book
+Schedule a quick check-up tomorrow,book
+Schedule a quick follow-up 2026-12-28,book
+Schedule a quick consultation tomorrow,book
+Grab the 1:30 pm slot 2026-12-24 for a checkup,book
+Grab the 9:30 am slot Thursday for a checkup,book
+Grab the 1:30 pm slot Thursday for a checkup,book
+Plan a checkup for 2026-12-21 at 15:00,book
+Plan a appointment for Wednesday at 16:00,book
+Plan a appointment for 2026-12-24 at 9am,book
+Need to schedule a appointment soon,book
+Need to schedule a check-up soon,book
+Cancel my appointment on 2026-12-24,cancel
+Cancel my check-up on Wednesday,cancel
+Cancel my checkup on Thursday,cancel
+I need to cancel my appointment for Wednesday,cancel
+I need to cancel my appointment for next Friday,cancel
+Please cancel my booking at 2pm,cancel
+Please cancel my booking at 10:00,cancel
+Please cancel my booking at 15:00,cancel
+Remove my appointment scheduled for next Friday,cancel
+Remove my consultation scheduled for tomorrow,cancel
+Remove my appointment scheduled for next Monday,cancel
+Can I cancel my consultation?,cancel
+Can I cancel my followup?,cancel
+Can I cancel my checkup?,cancel
+Call off my appointment today at 2pm,cancel
+Call off my appointment next Tuesday at 9:30 am,cancel
+Call off my appointment 2026-12-24 at 3pm,cancel
+"I won't make it next Monday, please cancel",cancel
+Delete my follow-up booking on next Tuesday,cancel
+Delete my checkup booking on tomorrow,cancel
+Delete my consultation booking on 2026-12-21,cancel
+Abort my checkup reservation,cancel
+Abort my check-up reservation,cancel
+Abort my consultation reservation,cancel
+Cancel the 9:30 am appointment on Wednesday,cancel
+Cancel the 15:00 appointment on Thursday,cancel
+Cancel the 2pm appointment on 2026-12-24,cancel
+Drop my upcoming consultation,cancel
+Drop my upcoming checkup,cancel
+Take me off the schedule for Thursday,cancel
+Take me off the schedule for 2026-12-28,cancel
+Take me off the schedule for next Friday,cancel
+I want to cancel an appointment,cancel
+Please remove my booking for 2026-12-24 at 11am,cancel
+Please remove my booking for next Friday at 9:30 am,cancel
+Please remove my booking for Thursday at 16:00,cancel
+Cancel my slot at 1:30 pm,cancel
+Cancel my slot at 3pm,cancel
+Unbook my followup on next Monday,cancel
+Unbook my follow-up on next Friday,cancel
+Unbook my followup on 2026-12-28,cancel
+Stop my scheduled follow-up,cancel
+Stop my scheduled check-up,cancel
+Cancel appointment,cancel
+I have to cancel my followup 2026-12-21,cancel
+I have to cancel my appointment tomorrow,cancel
+I have to cancel my followup 2026-12-28,cancel
+Withdraw my booking for next Tuesday,cancel
+Withdraw my booking for today,cancel
+Can you cancel my 2026-12-28 slot?,cancel
+Can you cancel my next Friday slot?,cancel
+No longer need my follow-up on next Tuesday,cancel
+No longer need my appointment on today,cancel
+Cancel the reservation I made for 3:30 pm,cancel
+Cancel the reservation I made for 11am,cancel
+Cancel the reservation I made for 10:00,cancel
+Please void my follow-up booking,cancel
+Please void my followup booking,cancel
+I must cancel 2026-12-21 at 10:00,cancel
+I must cancel 2026-12-21 at 3:30 pm,cancel
+I must cancel next Tuesday at 1:30 pm,cancel
+Release my 11am slot on 2026-12-21,cancel
+Release my 9:30 am slot on 2026-12-21,cancel
+Release my 11am slot on Wednesday,cancel
+Free up my check-up slot on Thursday,cancel
+Free up my followup slot on tomorrow,cancel
+Free up my checkup slot on next Tuesday,cancel
+Cancel my visit scheduled next Monday,cancel
+Cancel my visit scheduled next Friday,cancel
+Cancel my visit scheduled 2026-12-24,cancel
+Can you remove my follow-up appointment?,cancel
+Can you remove my appointment appointment?,cancel
+I'd like to cancel my booking,cancel
+Cancel my follow-up immediately,cancel
+Cancel my followup immediately,cancel
+Cancel my checkup immediately,cancel
+Opt out of my today appointment,cancel
+Opt out of my next Friday appointment,cancel
+Opt out of my next Monday appointment,cancel
+Scratch my followup for today,cancel
+Scratch my followup for 2026-12-28,cancel
+Scratch my consultation for next Friday,cancel
+Cancel my booking at 9am next Monday,cancel
+Cancel my booking at 2pm next Friday,cancel
+Cancel my booking at 2pm 2026-12-21,cancel
+Help me cancel an existing appointment,cancel
+Turn off my reservation for today,cancel
+Turn off my reservation for Thursday,cancel
+Turn off my reservation for tomorrow,cancel
+Revoke my consultation on next Tuesday,cancel
+Revoke my consultation on 2026-12-28,cancel
+Revoke my checkup on next Monday,cancel
+"I cannot attend my appointment at 16:00, cancel it",cancel
+"I cannot attend my checkup at 1:30 pm, cancel it",cancel
+"I cannot attend my check-up at 16:00, cancel it",cancel
+Cancel whatever I booked for tomorrow,cancel
+Cancel whatever I booked for Wednesday,cancel
+Please cancel my upcoming visit,cancel
+Cancel my followup reservation next Tuesday,cancel
+Cancel my appointment reservation Wednesday,cancel
+Cancel my consultation reservation 2026-12-28,cancel
+"Never mind my booking 2026-12-24, cancel it",cancel
+"Never mind my booking Thursday, cancel it",cancel
+What slots are available 2026-12-21?,check_availability
+What slots are available Thursday?,check_availability
+What slots are available next Monday?,check_availability
+Check availability for a checkup on 2026-12-24,check_availability
+Check availability for a followup on 2026-12-24,check_availability
+Check availability for a follow-up on next Friday,check_availability
+Do you have any openings Thursday at 11am?,check_availability
+Do you have any openings Wednesday at 3:30 pm?,check_availability
+Do you have any openings 2026-12-21 at 16:00?,check_availability
+Show me free times on next Friday,check_availability
+Show me free times on 2026-12-21,check_availability
+When is the next open slot for a check-up?,check_availability
+When is the next open slot for a followup?,check_availability
+Is 11am open on tomorrow?,check_availability
+Is 3:30 pm open on next Friday?,check_availability
+Is 3:30 pm open on next Tuesday?,check_availability
+Are there available appointments 2026-12-21?,check_availability
+Are there available appointments tomorrow?,check_availability
+Are there available appointments next Friday?,check_availability
+What times can I book a check-up 2026-12-28?,check_availability
+What times can I book a follow-up 2026-12-24?,check_availability
+What times can I book a check-up next Friday?,check_availability
+List open slots for Thursday,check_availability
+List open slots for Wednesday,check_availability
+List open slots for tomorrow,check_availability
+Is anyone free at 15:00 tomorrow?,check_availability
+Is anyone free at 11am next Monday?,check_availability
+Is anyone free at 1:30 pm 2026-12-21?,check_availability
+Any openings for a appointment 2026-12-28?,check_availability
+Any openings for a followup Wednesday?,check_availability
+Any openings for a checkup Wednesday?,check_availability
+Check open hours on next Monday,check_availability
+Check open hours on 2026-12-24,check_availability
+Check open hours on today,check_availability
+Can you check if 10:00 Wednesday is free?,check_availability
+Can you check if 9:30 am 2026-12-21 is free?,check_availability
+Can you check if 1:30 pm 2026-12-28 is free?,check_availability
+Which slots are left 2026-12-21?,check_availability
+Which slots are left next Monday?,check_availability
+Show available consultation times for next Friday,check_availability
+Show available consultation times for 2026-12-28,check_availability
+Show available checkup times for next Monday,check_availability
+Do you have space tomorrow?,check_availability
+Do you have space 2026-12-24?,check_availability
+Do you have space 2026-12-28?,check_availability
+Look up free slots for 2026-12-24,check_availability
+Look up free slots for 2026-12-21,check_availability
+Look up free slots for next Friday,check_availability
+Find available times for a followup,check_availability
+Find available times for a appointment,check_availability
+What is open on tomorrow?,check_availability
+What is open on next Monday?,check_availability
+See availability for 2026-12-21 at 16:00,check_availability
+See availability for Wednesday at 9am,check_availability
+See availability for Wednesday at 1:30 pm,check_availability
+Tell me when a appointment is available,check_availability
+Are there any free slots at 15:00?,check_availability
+Are there any free slots at 1:30 pm?,check_availability
+Are there any free slots at 9am?,check_availability
+Check schedule openings for Wednesday,check_availability
+Check schedule openings for 2026-12-28,check_availability
+Check schedule openings for tomorrow,check_availability
+Do you have an opening for a appointment?,check_availability
+Do you have an opening for a check-up?,check_availability
+Do you have an opening for a follow-up?,check_availability
+How busy is today?,check_availability
+How busy is Thursday?,check_availability
+Show remaining slots for 2026-12-28,check_availability
+Show remaining slots for Wednesday,check_availability
+Show remaining slots for next Monday,check_availability
+When can I come in for a followup?,check_availability
+When can I come in for a checkup?,check_availability
+When can I come in for a appointment?,check_availability
+Check if Thursday has morning slots,check_availability
+Any afternoon availability 2026-12-21?,check_availability
+Any afternoon availability next Friday?,check_availability
+Is Wednesday fully booked?,check_availability
+Is next Friday fully booked?,check_availability
+Is 2026-12-24 fully booked?,check_availability
+Check whether 11am is available today,check_availability
+Check whether 16:00 is available Thursday,check_availability
+Check whether 9am is available 2026-12-21,check_availability
+Available slots for checkup Wednesday,check_availability
+Available slots for appointment 2026-12-21,check_availability
+What openings do you have this week?,check_availability
+Find a free followup slot on today,check_availability
+Find a free follow-up slot on tomorrow,check_availability
+Find a free consultation slot on 2026-12-21,check_availability
+Could you list open appointments next Monday?,check_availability
+Could you list open appointments Wednesday?,check_availability
+See if 2026-12-21 at 11am is open,check_availability
+See if 2026-12-24 at 10:00 is open,check_availability
+See if next Tuesday at 16:00 is open,check_availability
+Any slots left for a followup?,check_availability
+Any slots left for a check-up?,check_availability
+Search open times on Wednesday,check_availability
+Search open times on 2026-12-21,check_availability
+Search open times on 2026-12-24,check_availability
+What hours are free on Thursday?,check_availability
+What hours are free on next Friday?,check_availability
+What hours are free on next Tuesday?,check_availability
+Do you have room on next Friday for a followup?,check_availability
+Do you have room on today for a follow-up?,check_availability
+Do you have room on 2026-12-21 for a appointment?,check_availability
+Show me open follow-up slots,check_availability
+Show me open consultation slots,check_availability
+Show me open followup slots,check_availability
+Check open times for tomorrow,check_availability
+Check open times for today,check_availability
+Check open times for next Monday,check_availability
+Show my appointments,view_appointments
+View my upcoming bookings,view_appointments
+What appointments do I have?,view_appointments
+List my scheduled visits,view_appointments
+Check my existing bookings,view_appointments
+When is my next check-up?,view_appointments
+When is my next follow-up?,view_appointments
+When is my next followup?,view_appointments
+Display my appointment history,view_appointments
+Show my past and upcoming appointments,view_appointments
+Do I have an appointment on 2026-12-21?,view_appointments
+Do I have an appointment on Wednesday?,view_appointments
+Am I booked for tomorrow?,view_appointments
+Am I booked for 2026-12-28?,view_appointments
+Am I booked for next Friday?,view_appointments
+Pull up my current reservations,view_appointments
+Review my booked slots,view_appointments
+What did I book for Wednesday?,view_appointments
+What did I book for next Friday?,view_appointments
+What did I book for 2026-12-28?,view_appointments
+Show my schedule,view_appointments
+Tell me my upcoming checkup time,view_appointments
+Tell me my upcoming check-up time,view_appointments
+Tell me my upcoming appointment time,view_appointments
+List all my appointments,view_appointments
+Check what I have booked,view_appointments
+Show me my followup bookings,view_appointments
+Show me my check-up bookings,view_appointments
+See my dashboard appointments,view_appointments
+Look up my reservation for next Friday,view_appointments
+Look up my reservation for tomorrow,view_appointments
+Look up my reservation for Wednesday,view_appointments
+Which appointments are active for me?,view_appointments
+Remind me when my appointment is,view_appointments
+Check my booked consultation on 2026-12-28,view_appointments
+Check my booked check-up on 2026-12-28,view_appointments
+Check my booked appointment on tomorrow,view_appointments
+Get my appointment list,view_appointments
+Verify if I have a booking at 3:30 pm,view_appointments
+Verify if I have a booking at 11am,view_appointments
+Verify if I have a booking at 3pm,view_appointments
+Show my confirmed bookings,view_appointments
+What time is my follow-up tomorrow?,view_appointments
+What time is my followup next Friday?,view_appointments
+What time is my consultation Thursday?,view_appointments
+Do I have any bookings this week?,view_appointments
+Inspect my current appointments,view_appointments
+Open my appointment summary,view_appointments
+Show appointments under my account,view_appointments
+Print my upcoming bookings,view_appointments
+Check my booking status,view_appointments
+When was my last checkup?,view_appointments
+When was my last check-up?,view_appointments
+When was my last appointment?,view_appointments
+Find my consultation reservation,view_appointments
+Find my followup reservation,view_appointments
+Find my checkup reservation,view_appointments
+Have I booked anything for next Friday?,view_appointments
+Have I booked anything for tomorrow?,view_appointments
+Have I booked anything for Thursday?,view_appointments
+Display all my bookings,view_appointments
+Where can I see my appointments?,view_appointments
+Show my active bookings,view_appointments
+List my cancelled and booked visits,view_appointments
+Check my personal calendar here,view_appointments
+Let me see my appointments,view_appointments
+Hello,greeting
+Hi there,greeting
+Hey NOVA,greeting
+Good morning,greeting
+Good afternoon,greeting
+Good evening,greeting
+"Hi, how are you?",greeting
+Hello assistant,greeting
+Hey there!,greeting
+Greetings,greeting
+Yo NOVA,greeting
+Morning!,greeting
+Afternoon!,greeting
+"Hi, nice to meet you",greeting
+"Hello, can you help me?",greeting
+"Hey, are you there?",greeting
+Hiya,greeting
+Howdy,greeting
+Good day,greeting
+"Hello, I just signed in",greeting
+"Hey, what's up?",greeting
+"Hi NOVA, good morning",greeting
+Greetings NOVA,greeting
+Welcome back,greeting
+"Hi there, assistant",greeting
+Hello there!,greeting
+"Hey, good afternoon",greeting
+"Hi, testing the chat",greeting
+"Hello, anyone home?",greeting
+Nice to see you NOVA,greeting
+Hey friend,greeting
+Good morning assistant,greeting
+Hi! Hope you are well,greeting
+Hola,greeting
+Heya,greeting
+"Hello, starting a chat",greeting
+"Hi, I need a hand",greeting
+Good evening NOVA,greeting
+"Hey there, ready to start",greeting
+"Hi, just saying hello",greeting
+"Hello, pleased to meet you",greeting
+"Hey, how is it going?",greeting
+What is the weather like today?,other
+Tell me a joke,other
+Who built this app?,other
+How much does a parking ticket cost?,other
+Reset my router,other
+What is the capital of France?,other
+Can you prescribe medication?,other
+Write a poem about clouds,other
+Give me stock market advice,other
+How do I cook pasta?,other
+What services do you offer?,other
+Where is your office address?,other
+What are your business hours?,other
+How long is a followup?,other
+How long is a consultation?,other
+How long is a checkup?,other
+Can I speak to a human?,other
+Do you accept insurance?,other
+Translate hello to Spanish,other
+Solve 2 plus 2,other
+Why is the sky blue?,other
+Recommend a good book,other
+What is NOVA?,other
+How does password hashing work?,other
+Tell me about your privacy policy,other
+Who is the administrator?,other
+How do I change my password?,other
+Explain random forests,other
+What is TF-IDF?,other
+Play some music,other
+Order a pizza for me,other
+Book a flight to London,other
+Send an email to my boss,other
+What movies are playing tonight?,other
+Give me a medical diagnosis,other
+Help with my taxes,other
+Check my bank balance,other
+Who won the game yesterday?,other
+Define artificial intelligence,other
+Random gibberish qwerty asdf,other
+I forgot my umbrella,other
+Can you drive me there?,other
+Tell me a fun fact,other
+"Thank you, goodbye!",other

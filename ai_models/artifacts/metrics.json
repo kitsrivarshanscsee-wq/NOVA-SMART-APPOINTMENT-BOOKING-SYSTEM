@@ -1,0 +1,98 @@
+{
+  "note": "All metrics below are measured on synthetic data only.",
+  "intent_classifier": {
+    "label": "Measured on synthetic held-out split",
+    "dataset_rows": 488,
+    "test_rows": 98,
+    "accuracy": 0.8776,
+    "classification_report": {
+      "book": {
+        "precision": 0.8571428571428571,
+        "recall": 0.96,
+        "f1-score": 0.9056603773584906,
+        "support": 25.0
+      },
+      "cancel": {
+        "precision": 0.9473684210526315,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.9,
+        "support": 21.0
+      },
+      "check_availability": {
+        "precision": 1.0,
+        "recall": 0.9545454545454546,
+        "f1-score": 0.9767441860465116,
+        "support": 22.0
+      },
+      "greeting": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1-score": 0.8571428571428571,
+        "support": 8.0
+      },
+      "other": {
+        "precision": 0.6666666666666666,
+        "recall": 0.4444444444444444,
+        "f1-score": 0.5333333333333333,
+        "support": 9.0
+      },
+      "view_appointments": {
+        "precision": 0.7222222222222222,
+        "recall": 1.0,
+        "f1-score": 0.8387096774193549,
+        "support": 13.0
+      },
+      "accuracy": 0.8775510204081632,
+      "macro avg": {
+        "precision": 0.865566694514063,
+        "recall": 0.8276887926887927,
+        "f1-score": 0.8352650718834247,
+        "support": 98.0
+      },
+      "weighted avg": {
+        "precision": 0.884818338362914,
+        "recall": 0.8775510204081632,
+        "f1-score": 0.8733698999038775,
+        "support": 98.0
+      }
+    },
+    "classification_report_text": "                    precision    recall  f1-score   support\n\n              book       0.86      0.96      0.91        25\n            cancel       0.95      0.86      0.90        21\ncheck_availability       1.00      0.95      0.98        22\n          greeting       1.00      0.75      0.86         8\n             other       0.67      0.44      0.53         9\n view_appointments       0.72      1.00      0.84        13\n\n          accuracy                           0.88        98\n         macro avg       0.87      0.83      0.84        98\n      weighted avg       0.88      0.88      0.87        98\n",
+    "model_path": "C:\\Users\\USER\\.gemini\\antigravity\\scratch\\nova\\ai_models\\artifacts\\intent_classifier.joblib"
+  },
+  "slot_model": {
+    "label": "Measured on synthetic held-out split (demonstration ranking model)",
+    "dataset_rows": 2400,
+    "test_rows": 480,
+    "accuracy": 0.8292,
+    "positive_rate": 0.5654,
+    "classification_report": {
+      "0": {
+        "precision": 0.8097560975609757,
+        "recall": 0.7942583732057417,
+        "f1-score": 0.8019323671497585,
+        "support": 209.0
+      },
+      "1": {
+        "precision": 0.8436363636363636,
+        "recall": 0.8560885608856088,
+        "f1-score": 0.8498168498168498,
+        "support": 271.0
+      },
+      "accuracy": 0.8291666666666667,
+      "macro avg": {
+        "precision": 0.8266962305986696,
+        "recall": 0.8251734670456752,
+        "f1-score": 0.8258746084833042,
+        "support": 480.0
+      },
+      "weighted avg": {
+        "precision": 0.8288843311160384,
+        "recall": 0.8291666666666667,
+        "f1-score": 0.8289671479888872,
+        "support": 480.0
+      }
+    },
+    "classification_report_text": "              precision    recall  f1-score   support\n\n           0       0.81      0.79      0.80       209\n           1       0.84      0.86      0.85       271\n\n    accuracy                           0.83       480\n   macro avg       0.83      0.83      0.83       480\nweighted avg       0.83      0.83      0.83       480\n",
+    "model_path": "C:\\Users\\USER\\.gemini\\antigravity\\scratch\\nova\\ai_models\\artifacts\\slot_model.joblib"
+  }
+}
